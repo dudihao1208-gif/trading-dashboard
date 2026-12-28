@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:58:58Z",
+  "generated_at": "2026-12-28T19:14:43Z",
   "source": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
   "events": [
     {
@@ -73,6 +73,14 @@
       "impact": "Low",
       "forecast": "0.5%",
       "previous": "0.9%"
+    },
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "date": "2026-12-28T09:30:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     },
     {
       "title": "HPI m/m",
