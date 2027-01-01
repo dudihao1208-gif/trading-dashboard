@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T16:31:50Z",
+  "generated_at": "2027-01-01T01:27:52Z",
   "source": "https://query1.finance.yahoo.com",
   "quotes": {
     "AAPL": {
-      "price": 336.22,
-      "change_percent": -1.8135093303740857,
+      "price": 337.33,
+      "change_percent": -1.489355488713029,
       "currency": "USD",
       "name": "Apple Inc.",
       "daily_closes": [
@@ -23,16 +23,12 @@
         {
           "t": 1798641000,
           "c": 339.9800109863281
-        },
-        {
-          "t": 1798727400,
-          "c": 336.2200012207031
         }
       ]
     },
     "NVDA": {
-      "price": 135.005,
-      "change_percent": -4.122576521553867,
+      "price": 134.85,
+      "change_percent": -4.2326539308287785,
       "currency": "USD",
       "name": "NVIDIA Corporation",
       "daily_closes": [
@@ -51,16 +47,12 @@
         {
           "t": 1798641000,
           "c": 136.6699981689453
-        },
-        {
-          "t": 1798727400,
-          "c": 135.0050048828125
         }
       ]
     },
     "TSLA": {
-      "price": 384.47,
-      "change_percent": -2.4237348357951216,
+      "price": 389.99,
+      "change_percent": -1.0227907212831733,
       "currency": "USD",
       "name": "Tesla, Inc.",
       "daily_closes": [
@@ -79,16 +71,12 @@
         {
           "t": 1798641000,
           "c": 387.5400085449219
-        },
-        {
-          "t": 1798727400,
-          "c": 384.4700012207031
         }
       ]
     },
     "GOOGL": {
-      "price": 279.02,
-      "change_percent": -3.593393683919577,
+      "price": 281.25,
+      "change_percent": -2.8228871536175815,
       "currency": "USD",
       "name": "Alphabet Inc.",
       "daily_closes": [
@@ -107,16 +95,12 @@
         {
           "t": 1798641000,
           "c": 282.04998779296875
-        },
-        {
-          "t": 1798727400,
-          "c": 279.0199890136719
         }
       ]
     },
     "AMZN": {
-      "price": 268.15,
-      "change_percent": -1.862831210657312,
+      "price": 270.02,
+      "change_percent": -1.1784511784511897,
       "currency": "USD",
       "name": "Amazon.com, Inc.",
       "daily_closes": [
@@ -135,16 +119,12 @@
         {
           "t": 1798641000,
           "c": 271.8399963378906
-        },
-        {
-          "t": 1798727400,
-          "c": 268.1499938964844
         }
       ]
     },
     "MSFT": {
-      "price": 455.765,
-      "change_percent": -0.9658634101823105,
+      "price": 457.31,
+      "change_percent": -0.6301471067556075,
       "currency": "USD",
       "name": "Microsoft Corporation",
       "daily_closes": [
@@ -163,16 +143,12 @@
         {
           "t": 1798641000,
           "c": 462.1700134277344
-        },
-        {
-          "t": 1798727400,
-          "c": 455.7650146484375
         }
       ]
     },
     "META": {
-      "price": 695.61,
-      "change_percent": -4.739667497466515,
+      "price": 703.13,
+      "change_percent": -3.7098408698748364,
       "currency": "USD",
       "name": "Meta Platforms, Inc.",
       "daily_closes": [
@@ -191,16 +167,12 @@
         {
           "t": 1798641000,
           "c": 705.1900024414062
-        },
-        {
-          "t": 1798727400,
-          "c": 695.6099853515625
         }
       ]
     },
     "SPY": {
-      "price": 721.46,
-      "change_percent": -1.767332933936061,
+      "price": 723.41,
+      "change_percent": -1.5018245193617052,
       "currency": "USD",
       "name": "State Street SPDR S&P 500 ETF T",
       "daily_closes": [
@@ -219,16 +191,12 @@
         {
           "t": 1798641000,
           "c": 729.6099853515625
-        },
-        {
-          "t": 1798727400,
-          "c": 721.4600219726562
         }
       ]
     },
     "QQQ": {
-      "price": 659.74,
-      "change_percent": -2.5868942503617487,
+      "price": 662.52,
+      "change_percent": -2.1764167380326604,
       "currency": "USD",
       "name": "Invesco QQQ Trust, Series 1",
       "daily_closes": [
@@ -247,16 +215,12 @@
         {
           "t": 1798641000,
           "c": 669.6300048828125
-        },
-        {
-          "t": 1798727400,
-          "c": 659.739990234375
         }
       ]
     },
     "MSTR": {
-      "price": 64.82,
-      "change_percent": 5.55284155674971,
+      "price": 64.1,
+      "change_percent": 4.380394072626603,
       "currency": "USD",
       "name": "Strategy Inc",
       "daily_closes": [
@@ -275,16 +239,12 @@
         {
           "t": 1798641000,
           "c": 62.41999816894531
-        },
-        {
-          "t": 1798727400,
-          "c": 64.81999969482422
         }
       ]
     },
     "COIN": {
-      "price": 94.65,
-      "change_percent": -3.644507787844853,
+      "price": 94.46,
+      "change_percent": -3.837931385523785,
       "currency": "USD",
       "name": "Coinbase Global, Inc.",
       "daily_closes": [
@@ -303,16 +263,12 @@
         {
           "t": 1798641000,
           "c": 93.30000305175781
-        },
-        {
-          "t": 1798727400,
-          "c": 94.6500015258789
         }
       ]
     },
     "INTC": {
-      "price": 55.553,
-      "change_percent": -4.218965517241379,
+      "price": 55.52,
+      "change_percent": -4.275862068965508,
       "currency": "USD",
       "name": "Intel Corporation",
       "daily_closes": [
@@ -331,16 +287,12 @@
         {
           "t": 1798641000,
           "c": 56.56999969482422
-        },
-        {
-          "t": 1798727400,
-          "c": 55.5526008605957
         }
       ]
     },
     "AMD": {
-      "price": 462.295,
-      "change_percent": -5.193593371887939,
+      "price": 466.37,
+      "change_percent": -4.35790164472335,
       "currency": "USD",
       "name": "Advanced Micro Devices, Inc.",
       "daily_closes": [
@@ -359,16 +311,12 @@
         {
           "t": 1798641000,
           "c": 473.04998779296875
-        },
-        {
-          "t": 1798727400,
-          "c": 462.2950134277344
         }
       ]
     },
     "CRCL": {
-      "price": 43.955,
-      "change_percent": -6.119179837676214,
+      "price": 43.89,
+      "change_percent": -6.258009397693298,
       "currency": "USD",
       "name": "Circle Internet Group, Inc.",
       "daily_closes": [
@@ -387,16 +335,12 @@
         {
           "t": 1798641000,
           "c": 43.380001068115234
-        },
-        {
-          "t": 1798727400,
-          "c": 43.95500183105469
         }
       ]
     },
     "SNDK": {
-      "price": 84.525,
-      "change_percent": -3.1953272633568064,
+      "price": 83.77,
+      "change_percent": -4.0600125980644775,
       "currency": "USD",
       "name": "Sandisk Corporation",
       "daily_closes": [
@@ -415,16 +359,12 @@
         {
           "t": 1798641000,
           "c": 85.55000305175781
-        },
-        {
-          "t": 1798727400,
-          "c": 84.5250015258789
         }
       ]
     },
     "PLTR": {
-      "price": 208.98,
-      "change_percent": 0.5533368618582335,
+      "price": 210.54,
+      "change_percent": 1.3039503440311684,
       "currency": "USD",
       "name": "Palantir Technologies Inc.",
       "daily_closes": [
@@ -443,10 +383,6 @@
         {
           "t": 1798641000,
           "c": 212.9199981689453
-        },
-        {
-          "t": 1798727400,
-          "c": 208.97999572753906
         }
       ]
     }
